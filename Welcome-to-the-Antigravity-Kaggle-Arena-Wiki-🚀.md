@@ -16,9 +16,9 @@ Welcome to the official documentation and knowledge base of the **Antigravity Ka
 
 ## 🏆 Current Benchmark Highlights
 
-| Competition (Common Name) | Kaggle Link | Track | Metric | Our Best CV | Top 1 World LB | Result Status | Case Study |
-|---|---|---|---|:---:|:---:|:---:|:---:|
-| **Predicting Heart Disease** (`playground-series-s6e2`) | [View on Kaggle 🔗](https://www.kaggle.com/competitions/playground-series-s6e2) | Clinical Tabular | ROC-AUC | **0.95536** | 0.95535 | 🥇 **#1 Surpassed** | [Read Report 📖](Predicting-Heart-Disease-Playground-S6E2) |
+| Competition (Common Name) | Kaggle Link | Track | Metric | Date Achieved | Our Best CV | Top 1 World LB | Result Status | Case Study |
+|---|---|---|---|:---:|:---:|:---:|:---:|:---:|
+| **Predicting Heart Disease** (`playground-series-s6e2`) | [View on Kaggle 🔗](https://www.kaggle.com/competitions/playground-series-s6e2) | Clinical Tabular | ROC-AUC | **Sep 27, 2026** | **0.95536** | 0.95535 | 🥇 **#1 Surpassed** | [Read Report 📖](Predicting-Heart-Disease-Playground-S6E2) |
 
 ---
 
