@@ -1,5 +1,3 @@
-# Welcome to the Antigravity Kaggle Arena Wiki 🚀
-
 Welcome to the official documentation and knowledge base of the **Antigravity Kaggle Arena**, an autonomous agentic competitive machine learning framework powered by **Google DeepMind's Antigravity**.
 
 ---
