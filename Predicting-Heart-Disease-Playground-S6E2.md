@@ -1,13 +1,9 @@
-# 🫀 Case Study: Predicting Heart Disease (Playground Series S6E2)
+# Competition Case Study: Playground Series Season 6 Episode 2
 
-[![Kaggle Competition](https://img.shields.io/badge/Kaggle-Competition%20Page-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/competitions/playground-series-s6e2)
-[![Leaderboard](https://img.shields.io/badge/Rank-1st%20Place%20(0.95536)-FBBF24?logo=kaggle&logoColor=white)](https://www.kaggle.com/competitions/playground-series-s6e2/leaderboard)
-
-- **Common Name**: **Predicting Heart Disease**
-- **Official Kaggle URL**: [https://www.kaggle.com/competitions/playground-series-s6e2](https://www.kaggle.com/competitions/playground-series-s6e2)
-- **Task Type**: Binary Tabular Classification (Heart Disease Presence vs Absence)  
-- **Dataset Scale**: 630,303 samples (630,000 synthetic + 303 original clinical records)  
-- **Evaluation Metric**: Area Under the ROC Curve (**ROC-AUC**)  
+**Competition Name**: [Playground Series - Season 6, Episode 2](https://www.kaggle.com/competitions/playground-series-s6e2)  
+**Task Type**: Binary Tabular Classification (Heart Disease Presence vs Absence)  
+**Dataset Scale**: 630,303 samples (630,000 synthetic + 303 original clinical records)  
+**Evaluation Metric**: Area Under the ROC Curve (**ROC-AUC**)  
 
 ---
 
