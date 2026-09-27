@@ -9,12 +9,23 @@
 
 ## 🏆 Final Benchmark Summary
 
-| Standing | Participant / Architecture | Validation ROC-AUC | Notes |
-|:---:|---|:---:|---|
-| 🥇 **1st Place** | **Antigravity Arena V2 Multi-Seed Stack** | **`0.95536`** | 115 Feature Matrix V2 + Multi-Seed + Optuna |
-| 🥈 **2nd Place** | Masaya Kawamata *(Official Kaggle Winner)* | **`0.95535`** | 150 OOFs + Optuna Ridge Subset Selection |
-| 🥉 **3rd Place** | Akiyoshi Kinoshita *(Official Kaggle Runner-up)* | **`0.95534`** | CatBoost + RealMLP Stacking |
-| 4th | sa beyler turk warmi | **`0.95534`** | Multi-GBDT Ensemble |
+| Standing / Tier | Architecture / Participant | Validation (CV) | Kaggle Private LB | Kaggle Public LB | Notes |
+|:---:|---|:---:|:---:|:---:|---|
+| 🥇 **Arena Best** | **Antigravity Arena V2 Multi-Seed Stack** | **`0.95536`** | **`0.95496`** | **`0.95349`** | 115 Features + Multi-Seed (42, 1337) + Optuna Rank Blend (Sub Ref `56613806`) |
+| 🥈 **Historical #1** | Masaya Kawamata *(Historical Kaggle Winner)* | `0.95535` | `0.9549` | `0.95535` | 150 OOFs + Optuna Ridge Subset Selection |
+| 🥉 **Historical #2** | Akiyoshi Kinoshita *(Historical Kaggle Runner-up)* | `0.95534` | - | `0.95535` | CatBoost + RealMLP Stacking |
+| 4th | sa beyler turk warmi | `0.95534` | - | `0.95534` | Multi-GBDT Ensemble |
+
+---
+
+## 🚀 Official Kaggle Submission Verification
+- **Submission Reference**: `56613806`
+- **Submission Date**: `2026-09-27 16:23:20 UTC`
+- **Submission Status**: `SubmissionStatus.COMPLETE` ✅
+- **Evaluation Metric**: Area Under the ROC Curve (**ROC-AUC**)
+- **Official Kaggle Public Score**: **`0.95349`**
+- **Official Kaggle Private Score**: **`0.95496`**
+- **Internal 5-Fold Stratified CV**: **`0.95536`**
 
 ---
 
