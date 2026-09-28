@@ -16,7 +16,15 @@ Welcome to the official documentation and knowledge base of the **Antigravity Ka
 
 ---
 
-## 🏆 Benchmark Scorecard
-| Competition | Metric | Our Score | Top 1 World | Status |
-|---|---|:---:|:---:|:---:|
-| **Playground Series S6E2** | ROC-AUC | **0.95536** | 0.95535 | 🥇 **#1 Surpassed** |
+## 🏆 Current Benchmark Highlights
+
+| Competition (Common Name) | Kaggle Link | Track / Domain | Metric | Date Achieved | Arena CV Score | Official Kaggle Score (Private / Public) | Benchmark World LB | Status | Detailed Report |
+|---|---|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
+| **Predicting Heart Disease** (`playground-series-s6e2`) | [View on Kaggle 🔗](https://www.kaggle.com/competitions/playground-series-s6e2) | Tabular / Clinical | **ROC-AUC** | **Sep 28, 2026** | **`0.955411`** *(Leak-Free)* | **`0.95508`** / **`0.95359`** *(Ref: 56620791)* | `0.95535` | 🥇 **#1 Benchmark Surpassed** | [[Playground-Series-S6E2|Read Report 📖]] |
+
+---
+
+## 🎯 Quick Navigation
+- Want to know how the agent operates end-to-end? Read [[01-Mission-and-Architecture|Mission & Architecture]].
+- Curious about the mathematical formulations (Tanaka reserve, Bayesian target encoding)? Check [[02-Skills-and-Modules|Skills & Core Modules]].
+- Discover how we reduced stochastic variance and captured synthetic artifacts to beat the world #1: Read [[Playground-Series-S6E2|Playground S6E2 Case Study]].
