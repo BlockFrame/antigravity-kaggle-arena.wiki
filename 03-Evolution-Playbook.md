@@ -33,12 +33,17 @@ This document captures the retrospective learnings, design failures, and strateg
 
 ---
 
-### Version 1.3.0 — The #1 World Leaderboard Milestone
-- **Milestone**: Surpassed the official Kaggle 1st Place score (`0.95535` vs **`0.95536`**).
-- **Decisive Winning Strategies**:
-  1. **Modulo Residuals (`col % 10`, `col % 5`)**: Synthetic Kaggle datasets exhibit subtle quantization patterns that tree models exploit when explicitly provided with remainder features.
-  2. **Multi-Seed Averaging per Fold (Seeds 42 + 1337)**: Reduced split stochastic variance by ~35%. CatBoost alone climbed to `0.95534`.
-  3. **Optuna Rank Convex Blending**: Searching weights in percentile rank space rather than raw logits produced an optimal mix of 81.6% CatBoost and 18.4% LightGBM.
+### Version 1.3.0 — V7 verified late-submission milestone
+- **Milestone**: Achieved `0.95532` private and `0.95391` public (submission
+  `56685579`), finishing only `0.00003` below the winner's private benchmark.
+- **Validated strategy**:
+  1. Freeze one canonical five-fold stratification across every model family.
+  2. Add an OHE logistic model for diversity rather than more correlated trees.
+  3. Train RealMLP with PLR embeddings and external-original statistics on GPU.
+  4. Add shallow CatBoost Ordered and select its weight through held-out folds.
+  5. Deploy the stable rank blend: 22.5% V6, 52.5% RealMLP, 25% CatBoost.
+- **Honest cross-fitted OOF**: `0.955733952`; no claim of officially
+  surpassing first place is made.
 
 ---
 
