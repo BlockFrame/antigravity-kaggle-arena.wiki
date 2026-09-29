@@ -5,4 +5,4 @@
 - [[03-Evolution-Playbook|Evolution Playbook]]
 
 ### Competitions
-- [[Playground-Series-S6E2|Playground S6E2 (V7 best)]]
+- [[Playground-Series-S6E2|Playground S6E2 (#1 Score)]]
